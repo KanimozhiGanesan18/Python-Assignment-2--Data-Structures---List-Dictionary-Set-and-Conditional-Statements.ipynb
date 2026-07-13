@@ -11,6 +11,7 @@ Set operations including Union and Intersection
 Understanding why sets do not support indexing
 Conditional statements using if, elif, and else
 User input validation and performance categorization
+
 🎯 Learning Objectives
 
 By completing this notebook, you will learn how to:
@@ -19,6 +20,7 @@ Work with Python Lists, Dictionaries, and Sets.
 Perform common data structure operations.
 Use conditional statements to implement decision-making logic.
 Build a strong foundation in Python programming.
+
 🛠️ Technologies Used
 Python 3
 Jupyter Notebook
