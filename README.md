@@ -1,0 +1,2 @@
+# Python-Assignment-2--Data-Structures---List-Dictionary-Set-and-Conditional-Statements.ipynb
+This repository contains Python exercises on Lists, Dictionaries, Sets, and Conditional Statements using a Jupyter Notebook. It includes hands-on examples to demonstrate data structure operations, decision-making, and problem-solving techniques. A beginner-friendly resource for building a strong foundation in Python programming.
